@@ -65,5 +65,11 @@
 <img src="https://img.shields.io/badge/Git-DDF5E5?style=flat-square&logo=git&logoColor=1F4E5A" height="24" alt="Git" />
 <img src="https://img.shields.io/badge/Linux-DDF5E5?style=flat-square&logo=linux&logoColor=1F4E5A" height="24" alt="Linux" />
 
-**Problem Solving**<br/>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A8D8F0,50:A9E5DC,100:C9F0D8&height=3&section=header" width="100%" alt="" />
+
+## 🧩 Problem Solving
+
 <a href="https://solved.ac/profile/trol4321"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=trol4321" alt="solved.ac tier" /></a>
