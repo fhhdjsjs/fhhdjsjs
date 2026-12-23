@@ -49,39 +49,16 @@
 
 ## 🧊 Tech Stacks
 
-<div align="center">
+**Languages**<br/>
+<img src="https://img.shields.io/badge/C-D3ECF8?style=flat-square&logo=c&logoColor=1F4E5A" height="24" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-D3ECF8?style=flat-square&logo=cplusplus&logoColor=1F4E5A" height="24" alt="C++" />
+<img src="https://img.shields.io/badge/Python-D3ECF8?style=flat-square&logo=python&logoColor=1F4E5A" height="24" alt="Python" />
 
-### Languages
+**Frameworks**<br/>
+<img src="https://img.shields.io/badge/PyTorch-CFF1EB?style=flat-square&logo=pytorch&logoColor=1F4E5A" height="24" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Transformers-CFF1EB?style=flat-square&logo=huggingface&logoColor=1F4E5A" height="24" alt="Transformers" />
+<img src="https://img.shields.io/badge/FastAPI-CFF1EB?style=flat-square&logo=fastapi&logoColor=1F4E5A" height="24" alt="FastAPI" />
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python&theme=light" alt="C, C++, Python" />
-
-### Frameworks
-
-<img src="https://skillicons.dev/icons?i=pytorch,fastapi&theme=light" alt="PyTorch, FastAPI" />
-
-<img src="https://img.shields.io/badge/Hugging%20Face%20Transformers-A9E5DC?style=for-the-badge&logo=huggingface&logoColor=1F4E5A" alt="Hugging Face Transformers" />
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,linux&theme=light" alt="Git, Linux" />
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A8D8F0,50:A9E5DC,100:C9F0D8&height=3&section=header" width="100%" alt="" />
-
-## 🐍 Contributions
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-  <img src="./profile/snake.svg" width="100%" alt="Contribution snake" />
-</picture>
-
-<br/><br/>
-
-<img src="./profile/streak.svg" alt="GitHub streak" />
-
-</div>
+**Tools**<br/>
+<img src="https://img.shields.io/badge/Git-DDF5E5?style=flat-square&logo=git&logoColor=1F4E5A" height="24" alt="Git" />
+<img src="https://img.shields.io/badge/Linux-DDF5E5?style=flat-square&logo=linux&logoColor=1F4E5A" height="24" alt="Linux" />
