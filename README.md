@@ -1,5 +1,9 @@
 # 안녕하세요, 최준희입니다 👋
+
 ## 🎓 Education
+
+**한양대학교** | 합류 예정
+- [Hanyang Data Mining & Algorithm Laboratory](https://sites.google.com/view/hyudatalab/home)
 
 **한성대학교** | 2022 ~ 2026
 - 빅데이터트랙
@@ -36,6 +40,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:A8D8F0,50:A9E5DC,100:C9F0D8&height=3&section=header" width="100%" alt="" />
 
+## 📜 Certifications
+
+**ADsP | 데이터분석 준전문가**
+- 한국데이터산업진흥원
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A8D8F0,50:A9E5DC,100:C9F0D8&height=3&section=header" width="100%" alt="" />
+
 ## 🧊 Tech Stacks
 
 **Languages**<br/>
@@ -51,3 +64,6 @@
 **Tools**<br/>
 <img src="https://img.shields.io/badge/Git-DDF5E5?style=flat-square&logo=git&logoColor=1F4E5A" height="24" alt="Git" />
 <img src="https://img.shields.io/badge/Linux-DDF5E5?style=flat-square&logo=linux&logoColor=1F4E5A" height="24" alt="Linux" />
+
+**Problem Solving**<br/>
+<a href="https://solved.ac/profile/trol4321"><img src="https://img.shields.io/badge/solved.ac-Gold%20IV-FFE8A3?style=flat-square&labelColor=D3ECF8" height="24" alt="solved.ac Gold IV" /></a>
