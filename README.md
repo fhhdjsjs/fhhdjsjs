@@ -1,4 +1,3 @@
-## 🌊 About Me
 # 안녕하세요, 최준희입니다 👋
 ### 🎓 Education
 
