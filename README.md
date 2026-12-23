@@ -2,10 +2,10 @@
 
 ## 🎓 Education
 
-**한양대학교** | 2027.3 ~ current
+**- 한양대학교** | 2027.3 ~ current
 - [Hanyang Data Mining & Algorithm Laboratory](https://sites.google.com/view/hyudatalab/home)
 
-**한성대학교** | 2022 ~ 2026
+**- 한성대학교** | 2022 ~ 2026
 - 빅데이터트랙
 - 디지털콘텐츠·가상현실 트랙
 
