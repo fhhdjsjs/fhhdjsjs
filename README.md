@@ -1,13 +1,3 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=40&duration=3000&pause=1000&color=4FB3BF&center=true&vCenter=true&width=750&height=80&lines=Hi%2C+I'm+Joonhee+Choi!;Making+large+models+cheaper+to+use" alt="Hi, I'm Joonhee Choi!" />
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:A8D8F0,50:A9E5DC,100:C9F0D8&height=3&section=header" width="100%" alt="" />
-
 ## 🌊 About Me
 
 ### 🎓 Education
