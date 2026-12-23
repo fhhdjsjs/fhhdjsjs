@@ -2,7 +2,7 @@
 
 ## 🎓 Education
 
-**한양대학교** | 합류 예정
+**한양대학교** | 2027.3 ~ current
 - [Hanyang Data Mining & Algorithm Laboratory](https://sites.google.com/view/hyudatalab/home)
 
 **한성대학교** | 2022 ~ 2026
