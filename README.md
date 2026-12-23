@@ -66,4 +66,4 @@
 <img src="https://img.shields.io/badge/Linux-DDF5E5?style=flat-square&logo=linux&logoColor=1F4E5A" height="24" alt="Linux" />
 
 **Problem Solving**<br/>
-<a href="https://solved.ac/profile/trol4321"><img src="https://img.shields.io/badge/solved.ac-Gold%20IV-FFE8A3?style=flat-square&labelColor=D3ECF8" height="24" alt="solved.ac Gold IV" /></a>
+<a href="https://solved.ac/profile/trol4321"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=trol4321" alt="solved.ac tier" /></a>
